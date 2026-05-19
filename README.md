@@ -1,3 +1,10 @@
+> **Preparing for coding interviews at top companies?**
+> [LeakCode](https://leakcode.dev) gives you 60,000+ leaked interview questions from 2,000+ companies in one searchable place. Sources include [1Point3Acres](https://leakcode.dev/blog/1point3acres-explained), LeetCode Discuss, Reddit, Glassdoor, and more. Free at [leakcode.dev](https://leakcode.dev).
+>
+> Start here: [Amazon](https://leakcode.dev/company/amazon) · [Google](https://leakcode.dev/company/google) · [Microsoft](https://leakcode.dev/company/microsoft) · [Apple](https://leakcode.dev/company/apple) · [Salesforce](https://leakcode.dev/company/salesforce) · [Lyft](https://leakcode.dev/company/lyft)
+
+---
+
 # Interviews
 > Pass your coding interviews with [The Daily Byte](https://thedailybyte.dev/?ref=kevin)  
 > [30,000+ Software Engineers have trusted us with their interview prep](https://thedailybyte.dev/?ref=kevin).
